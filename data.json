@@ -1,59 +1,59 @@
 {
   "location": "Campus Point, California",
-  "date_display": "Saturday, November 28, 2026",
-  "updated_display": "7:15 PM PST",
+  "date_display": "Sunday, November 29, 2026",
+  "updated_display": "4:30 AM PST",
   "harvest": {
     "station": "46218",
     "name": "Harvest",
-    "wave_height_ft": 8.2,
-    "period_sec": 14.0,
-    "direction_deg": 282.0
+    "wave_height_ft": 5.9,
+    "period_sec": 13.0,
+    "direction_deg": 296.0
   },
   "channel": {
     "station": "46053",
     "name": "East Santa Barbara",
-    "wave_height_ft": 6.6,
-    "period_sec": 13.0,
-    "direction_deg": 275.0
+    "wave_height_ft": 4.3,
+    "period_sec": 14.0,
+    "direction_deg": 283.0
   },
   "surf_estimate": {
-    "low_ft": 3.0,
-    "high_ft": 6.0,
+    "low_ft": 2.0,
+    "high_ft": 3.0,
     "method": "Harvest swell adjusted for Campus Point exposure",
     "inputs": {
-      "harvest_height_ft": 8.2,
-      "period_sec": 14.0,
-      "direction_deg": 282.0,
-      "channel_height_ft": 6.6
+      "harvest_height_ft": 5.9,
+      "period_sec": 13.0,
+      "direction_deg": 296.0,
+      "channel_height_ft": 4.3
     },
     "disclaimer": "Experimental estimate only. Not a measured or validated Campus Point breaking-wave height."
   },
   "water_temp": {
     "station": "NASA MUR",
-    "temp_f": 71.2,
+    "temp_f": 71.0,
     "source": "NASA MUR satellite SST near Campus Point",
-    "observed": "2026-11-27T09:00:00Z"
+    "observed": "2026-11-28T09:00:00Z"
   },
   "tides": [
     {
       "type": "HIGH",
-      "time": "1:12 AM",
-      "height_ft": 3.8
+      "time": "2:16 AM",
+      "height_ft": 3.9
     },
     {
       "type": "LOW",
-      "time": "5:13 AM",
-      "height_ft": 2.8
+      "time": "6:36 AM",
+      "height_ft": 2.9
     },
     {
       "type": "HIGH",
-      "time": "11:28 AM",
-      "height_ft": 6.1
+      "time": "12:34 PM",
+      "height_ft": 5.4
     },
     {
       "type": "LOW",
-      "time": "7:09 PM",
-      "height_ft": -0.8
+      "time": "8:07 PM",
+      "height_ft": -0.4
     }
   ],
   "campus_cam": {
