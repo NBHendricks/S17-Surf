@@ -1,13 +1,13 @@
 {
   "location": "Campus Point, California",
   "date_display": "Friday, December 4, 2026",
-  "updated_display": "2:13 AM PST",
+  "updated_display": "11:24 AM PST",
   "harvest": {
     "station": "46218",
     "name": "Harvest",
-    "wave_height_ft": 11.2,
-    "period_sec": 8.0,
-    "direction_deg": 306.0
+    "wave_height_ft": 12.1,
+    "period_sec": 11.0,
+    "direction_deg": 312.0
   },
   "channel": {
     "station": "46053",
@@ -18,21 +18,21 @@
   },
   "surf_estimate": {
     "low_ft": 1.0,
-    "high_ft": 2.0,
+    "high_ft": 1.5,
     "method": "Harvest swell adjusted for Campus Point exposure",
     "inputs": {
-      "harvest_height_ft": 11.2,
-      "period_sec": 8.0,
-      "direction_deg": 306.0,
+      "harvest_height_ft": 12.1,
+      "period_sec": 11.0,
+      "direction_deg": 312.0,
       "channel_height_ft": null
     },
     "disclaimer": "Experimental estimate only. Not a measured or validated Campus Point breaking-wave height."
   },
   "water_temp": {
     "station": "NASA MUR",
-    "temp_f": 70.5,
+    "temp_f": 69.5,
     "source": "NASA MUR satellite SST near Campus Point",
-    "observed": "2026-12-02T09:00:00Z"
+    "observed": "2026-12-03T09:00:00Z"
   },
   "tides": [
     {
