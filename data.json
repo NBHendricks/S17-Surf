@@ -1,7 +1,7 @@
 {
   "location": "Campus Point, California",
-  "date_display": "Thursday, December 17, 2026",
-  "updated_display": "6:08 PM PST",
+  "date_display": "Friday, December 18, 2026",
+  "updated_display": "12:42 AM PST",
   "harvest": {
     "station": "46218",
     "name": "Harvest",
@@ -26,23 +26,23 @@
   "tides": [
     {
       "type": "HIGH",
-      "time": "4:00 AM",
-      "height_ft": 4.4
+      "time": "4:33 AM",
+      "height_ft": 4.9
     },
     {
       "type": "LOW",
-      "time": "10:37 AM",
-      "height_ft": 2.1
+      "time": "11:39 AM",
+      "height_ft": 1.3
     },
     {
       "type": "HIGH",
-      "time": "3:35 PM",
-      "height_ft": 3.1
+      "time": "5:14 PM",
+      "height_ft": 3.0
     },
     {
       "type": "LOW",
-      "time": "9:30 PM",
-      "height_ft": 1.4
+      "time": "10:15 PM",
+      "height_ft": 1.7
     }
   ],
   "campus_cam": {
