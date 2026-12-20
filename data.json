@@ -1,7 +1,7 @@
 {
   "location": "Campus Point, California",
   "date_display": "Saturday, December 19, 2026",
-  "updated_display": "5:49 PM PST",
+  "updated_display": "11:56 PM PST",
   "harvest": {
     "station": "46218",
     "name": "Harvest",
@@ -12,16 +12,16 @@
   "channel": {
     "station": "46053",
     "name": "East Santa Barbara",
-    "wave_height_ft": 5.9,
-    "period_sec": 19.0,
-    "direction_deg": 266.0
+    "wave_height_ft": 6.6,
+    "period_sec": 17.0,
+    "direction_deg": 270.0
   },
   "surf_estimate": null,
   "water_temp": {
     "station": "NASA MUR",
-    "temp_f": null,
-    "source": "NASA MUR satellite SST temporarily unavailable",
-    "observed": null
+    "temp_f": 68.9,
+    "source": "NASA MUR satellite SST near Campus Point",
+    "observed": "2026-12-18T09:00:00Z"
   },
   "tides": [
     {
