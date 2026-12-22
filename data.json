@@ -1,7 +1,7 @@
 {
   "location": "Campus Point, California",
   "date_display": "Monday, December 21, 2026",
-  "updated_display": "4:25 PM PST",
+  "updated_display": "10:59 PM PST",
   "harvest": {
     "station": "46218",
     "name": "Harvest",
@@ -12,9 +12,9 @@
   "channel": {
     "station": "46053",
     "name": "East Santa Barbara",
-    "wave_height_ft": 7.5,
-    "period_sec": 8.0,
-    "direction_deg": 249.0
+    "wave_height_ft": null,
+    "period_sec": null,
+    "direction_deg": null
   },
   "surf_estimate": null,
   "water_temp": {
