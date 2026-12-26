@@ -1,7 +1,7 @@
 {
   "location": "Campus Point, California",
   "date_display": "Saturday, December 26, 2026",
-  "updated_display": "12:31 AM PST",
+  "updated_display": "7:14 AM PST",
   "harvest": {
     "station": "46218",
     "name": "Harvest",
@@ -21,7 +21,7 @@
     "station": "NASA MUR",
     "temp_f": 67.8,
     "source": "NASA MUR satellite SST near Campus Point",
-    "observed": "2026-12-24T09:00:00Z"
+    "observed": "2026-12-25T09:00:00Z"
   },
   "tides": [
     {
