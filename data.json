@@ -1,7 +1,7 @@
 {
   "location": "Campus Point, California",
-  "date_display": "Wednesday, December 30, 2026",
-  "updated_display": "7:00 PM PST",
+  "date_display": "Thursday, December 31, 2026",
+  "updated_display": "2:36 AM PST",
   "harvest": {
     "station": "46218",
     "name": "Harvest",
@@ -19,11 +19,32 @@
   "surf_estimate": null,
   "water_temp": {
     "station": "NASA MUR",
-    "temp_f": 67.0,
-    "source": "NASA MUR satellite SST near Campus Point",
-    "observed": "2026-12-29T09:00:00Z"
+    "temp_f": null,
+    "source": "NASA MUR satellite SST temporarily unavailable",
+    "observed": null
   },
-  "tides": [],
+  "tides": [
+    {
+      "type": "HIGH",
+      "time": "3:55 AM",
+      "height_ft": 5.0
+    },
+    {
+      "type": "LOW",
+      "time": "11:05 AM",
+      "height_ft": 1.1
+    },
+    {
+      "type": "HIGH",
+      "time": "4:43 PM",
+      "height_ft": 2.9
+    },
+    {
+      "type": "LOW",
+      "time": "9:38 PM",
+      "height_ft": 1.8
+    }
+  ],
   "campus_cam": {
     "video_id": "sVENjHlL4Pk",
     "title": "Campus Point Surf Cam"
